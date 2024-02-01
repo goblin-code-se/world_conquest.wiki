@@ -1,4 +1,4 @@
 Welcome to the Wiki.
 
 Table of Contents:
-[Style Guide](Style Guide.md)
+[Style Guide](Style%20Guide.md)
