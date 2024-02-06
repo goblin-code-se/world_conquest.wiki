@@ -11,17 +11,20 @@ start("`**Start**`")
 
 subgraph Administration
 doc(Documentation development)
+pert(Pert Chart)
+risk(Risk analysis)
+sprint(Sprint documentation)
 end
-start --> doc --> MVP
+start --> doc --> pert & risk & sprint --> MVP
 
 subgraph Early Development
 earlyA(Work on basic board structure)
 earlyB(Game Logic)
-earlyC(Graphics)
 earlyD(Mockup Graphics, basic implementation)
+earlyC(Graphics)
 end
 start --> earlyA --> earlyB & earlyD
-earlyB & earlyD --> earlyC
+earlyD & earlyB --> earlyC
 
 %% Player interaction
 subgraph Player Interaction
@@ -29,8 +32,8 @@ H(Timer)
 F(Basic AI)
 L(Advanced AI)
 end
-earlyC --> H --> MVP
 earlyB --> F
+earlyC --> H --> MVP
 F --> L --> S2
 F --> MVP
 
