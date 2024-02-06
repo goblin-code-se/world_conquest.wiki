@@ -4,7 +4,7 @@
 **Admin**
 - [Deadlines](Deadlines.md)
 - [PERT](PERT.md)
-- [Meeting notes](Meeting%20notes.md)
+- [Meeting notes](Meeting-notes.md)
 
 **Risk Analysis**
 - [Risk Matrix and Chart](Risk%20Analysis.md)
