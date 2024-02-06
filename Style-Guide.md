@@ -1,4 +1,3 @@
-<<<<<<< HEAD:Style Guide.md
 # Style Guide
 
 All pull requests have to conform to these styling rules before they can be merged. These rules are not fully complete and will be updated as we get more familiar with the language and whenever any style related problems arise. If anybody has any questions about the style guide or believes that an alteration of the style would be better than what is listed here, feel free to bring that up.
@@ -177,4 +176,4 @@ If an expression is too long to comfortably fit on one line you can split it acr
 
 There are some scenarios where alignment can be used to increase readability. For example, if you’re defining an Enum and there is a consistent mapping of NAME = integer, consider aligning the equals signs with whitespace to make it easier to read. This will also result in all the integers being aligned. There are many similar scenarios that can benefit from using whitespace to align similar elements together, but sometimes this can worsen readability so judge it based on the situation at hand. As a general rule, I would say so long as the identifiers are close enough in length it will improve readability.
 I will amend this to give exact values at some point in the future to make this more clear but for now I will keep it general.
->>>>>>> c9d8ad6ba7af3eb958eefb637eed9f806851aec8:Style-Guide.md
+
