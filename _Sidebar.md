@@ -1,11 +1,11 @@
 **Programming**
-- [Style Guide](Style%20Guide.md)
+- [Style Guide](Style-Guide)
 
 **Admin**
-- [Deadlines](Deadlines.md)
-- [PERT](PERT.md)
-- [Meeting notes](Meeting-notes.md)
+- [Deadlines](Deadlines)
+- [PERT](PERT)
+- [Meeting notes](Meeting-notes)
 - Sprint documentation
 
 **Risk Analysis**
-- [Risk Matrix and Chart](Risk%20Analysis.md)
+- [Risk Matrix and Chart](Risk%20Analysis)
