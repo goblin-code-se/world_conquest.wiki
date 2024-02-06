@@ -4,3 +4,6 @@
 **Admin**
 - [Deadlines](Deadlines.md)
 - [PERT](PERT.md)
+
+**Risk Analysis**
+- [Risk Matrix and Chart](Risk%20Analysis.md)
