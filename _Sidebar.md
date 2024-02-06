@@ -1,6 +1,5 @@
-# Programming
+- Programming
 - [Style Guide](Style%20Guide.md)
 
-
-# Admin
+- Admin
 - [Deadlines](Deadlines.md)
