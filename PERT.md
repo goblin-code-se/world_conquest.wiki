@@ -14,8 +14,9 @@ doc(Documentation development)
 pert(Pert Chart)
 risk(Risk analysis)
 sprint(Sprint documentation)
+meet(Meeting documentation)
 end
-start --> doc --> pert & risk & sprint --> MVP
+start --> doc --> pert & risk & sprint & meet --> MVP
 
 subgraph Early Development
 earlyA(Work on basic board structure)
