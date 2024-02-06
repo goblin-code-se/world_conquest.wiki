@@ -26,7 +26,6 @@ earlyB(Game Logic)
 earlyD(Mockup Graphics, basic implementation)
 earlyC(Graphics)
 earlyE(Learn Godot)
-click earlyE "https://codeberg.org/goblin_code/risk/issues/4" "Issue 4"
 end
 start --> earlyA --> earlyB & earlyD
 earlyD & earlyB --> earlyC
