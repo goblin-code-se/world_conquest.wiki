@@ -8,4 +8,4 @@
 - Sprint documentation
 
 **Risk Analysis**
-- [Risk Matrix and Chart](Risk%20Analysis)
+- [Risk Matrix and Chart](Risk%20Analysis.md)
