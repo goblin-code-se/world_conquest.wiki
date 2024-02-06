@@ -25,10 +25,11 @@ earlyA(Work on basic board structure)
 earlyB(Game Logic)
 earlyD(Mockup Graphics, basic implementation)
 earlyC(Graphics)
+earlyE(Learn Godot)
 end
 start --> earlyA --> earlyB & earlyD
 earlyD & earlyB --> earlyC
-
+start --> earlyE --> earlyD & earlyB
 %% Player interaction
 subgraph Player Interaction
 H(Timer)
