@@ -7,6 +7,8 @@ S2("`**Product Stage 2**`")
 Z("`**Final project delivery**`")
 MVP --> S2 --> Z
 
+classDef critical stroke:#f00
+
 start("`**Start**`")
 
 subgraph Administration
@@ -43,9 +45,10 @@ graphA(3D)
 graphB(Simulated dice rolling)
 graphC(Menus and tutorial)
 graphD(Cards)
-graphE(UI)
+graphE(UI):::critical
 end
-earlyC --> graphA & graphB & graphC & graphD & graphE
+earlyC --> graphA & graphB & graphC & graphD
+earlyC --> graphE
 graphC & graphD & graphE --> MVP
 graphB & graphA ---> S2
 
