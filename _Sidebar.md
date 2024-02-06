@@ -5,6 +5,7 @@
 - [Deadlines](Deadlines.md)
 - [PERT](PERT.md)
 - [Meeting notes](Meeting-notes.md)
+- Sprint documentation
 
 **Risk Analysis**
 - [Risk Matrix and Chart](Risk%20Analysis.md)
