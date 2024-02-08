@@ -9,10 +9,12 @@
 ### Issues discussed this meeting
 
 - Game rules
+- Game mechanics
+
 
 ### Decisions agreed this meeting
 
-- N/A
+- Length of turns
 
 ### Date of next meeting
 
