@@ -5,6 +5,7 @@
 - [Deadlines](Deadlines)
 - [PERT](PERT)
 - [Meeting notes](Meeting-notes)
+- [Choice of Programming Language](Choice%20of%20Programming%20Language.md)
 - Sprint documentation
 
 **Risk Analysis**
