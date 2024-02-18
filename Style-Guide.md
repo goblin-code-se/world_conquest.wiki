@@ -34,7 +34,7 @@ In the instance of a variable name being reused with no relation to the previous
 
 ## Whitespace
 
-Whitespace should be spaces, not tabs. 4 spaces for each indentation level. Other than this, whitespace is mostly enforced by the language
+Whitespace should be done with tabs, allowing for adjustable tab sizes per user without messing with the file structure.
 
 ## Classes
 
