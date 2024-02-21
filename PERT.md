@@ -9,7 +9,7 @@ S2 --> Z
 
 classDef critical stroke:#f00
 
-start("`**Start**`")
+start("`**Start**`"):::critical
 
 subgraph Administration
 doc(Documentation development)
@@ -21,13 +21,15 @@ end
 start --> doc --> pert & risk & sprint & meet --> MVP
 
 subgraph Early Development
-earlyA(Work on basic board structure)
+earlyA(Board structure)
 earlyB(Game Logic)
-earlyC(Graphics)
-earlyD(Mockup Graphics, basic implementation)
-earlyE(Learn Godot)
+earlyD(Mockup Art)
+earlyF(Programmer Art UI)
+earlyG(Simulated dice rolling)
+earlyH(Player Interaction)
 end
-start --> earlyA & earlyE --> earlyB & earlyD  --> earlyC
+start --> earlyG & earlyA & earlyB & earlyF & earlyD 
+earlyA --> earlyH
 
 %% Player interaction
 subgraph Player Interaction
@@ -35,17 +37,17 @@ H(Timer)
 F(Basic AI)
 L(Advanced AI)
 end
-earlyB --> F --> MVP --> L --> S2
-earlyC --> H --> MVP 
+earlyB & earlyG --> F --> MVP --> L --> S2
+H --> MVP 
+earlyH --> H & F
 
 subgraph Advanced Graphics
-graphA(3D)
-graphB(Simulated dice rolling)
 graphC(Menus and tutorial)
 graphD(Cards)
-graphE(UI):::critical
+graphE(Clean UI)
+graphA(Fun dice interactions)
 end
-earlyC --> graphC & graphD & graphE --> MVP --> graphA & graphB --> S2
+earlyF & earlyD --> graphE --> MVP --> graphC & graphD & graphA --> S2
 
 subgraph Game Variations and customisation
 M(Game Variations)
