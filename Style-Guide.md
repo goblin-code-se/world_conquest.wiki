@@ -96,3 +96,6 @@ class Map:
     def _init(map_nodes: Array[Node]):
         var nodes = map_nodes
 ```
+
+# Strings
+For strings, always prefer `"` over `'` unless `"` is not possible for the scenario, e.g. format strings if godot supports them like this.
