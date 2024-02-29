@@ -5,19 +5,28 @@
 ### Issues discussed this meeting
 
 - Implementation of UI
-- Data structure involves in breadth-first search
+- Data structure involved in breadth-first search
 
 ### Decisions agreed this meeting
 
 - Graph data structure needs reworking
+  - Needs better type hinting
+  - Clarification is needed on what `vertices` variable exactly means
+    - If this means "nodes", rename as such to `nodes`
 - UI must be merged ASAP
 
 ##### Tasks for first sprint (third week):
 
 ###### John
-- Implementation of graph
-- Work on visualisation of edges of graph
-- Weighted edges for network flow AI
+- ~~Implementation of graph~~
+- ~~Work on visualisation of edges of graph~~
+- Weighted edges for network flow AI (later)
+- Refactor graph code
+  - Clarification is needed on what `vertices` variable exactly means
+    - If this means "nodes", rename as such to `nodes`
+  - Implement better type hinting
+    - Hints need to be specified on all variable definitions and method arguments
+    - Arrays should also have the type they contain stored, e.g. `Array[String]`
 
 ###### Finn
 - ~~Design concepts~~
@@ -38,6 +47,7 @@
 ###### Mei
 - PR review
 - Code cleanup for pull requests
+- Improve breath-first search algorithm for graph
 - **If John is busy:**
   - Implementation of graph
   - Work on visualisation of edges of graph
