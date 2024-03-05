@@ -89,7 +89,7 @@ I will amend this to give exact values at some point in the future to make this 
 
 ## Constructors
 
-When passing variables to a constructor, try to avoid pre-initialising those variables with dummy values. Instead use the format of classname_variablename in the parameters and assign that to variablename. E.G.
+When passing variables to a constructor, try to avoid pre-initialising those variables with dummy values. Instead use the format of `_name` in the class and `name` and assign that to variablename. E.G.
 
 ```gdscript
 class Map:
