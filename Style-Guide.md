@@ -93,8 +93,11 @@ When passing variables to a constructor, try to avoid pre-initialising those var
 
 ```gdscript
 class Map:
-    def _init(map_nodes: Array[Node]):
-        var nodes = map_nodes
+
+    var _nodes: Array[Node]
+
+    def _init(nodes):
+        nodes = map_nodes
 ```
 
 # Strings
