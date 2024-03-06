@@ -6,4 +6,4 @@ Sprint Meetings:
 - [2024-02-28 (THIRD MEETING FOR FIRST SPRINT)](Meeting-Note-2024%2F02%2F28)
 
 Meetings with Client:
-- 2024-02-22
+- [2024-02-22] (Meeting%20Note%202024/02/22)
