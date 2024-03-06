@@ -11,7 +11,8 @@
 ### Decisions agreed this meeting
 
 - Postponement of 3D dice roll implementation
-- UI needs to be finalised
+- UI needs to be finalised 
+- John's backend data structure and Finn's frontend UI desperately need to be merged/connected
 
 ### Date of next meeting
 
