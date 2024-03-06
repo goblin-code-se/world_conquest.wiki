@@ -8,3 +8,4 @@ Sprint Meetings:
 
 Meetings with Client:
 - [2024-02-22](Meeting%20Note%202024/02/22)
+- [2024-03-06](Meeting%20Note%202024/03/06%20[Client])
