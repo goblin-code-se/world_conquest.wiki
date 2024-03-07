@@ -11,6 +11,8 @@
 | Team member accidentally commits to main in repo | Project | Likely | Moderate | Instil clear access rights for team members, and distinguish from team leader, who will approve and deny pull requests. Alternatively, use project history to revert incorrect changes | No | | N/A for now |
 | Team member accidentally force pushes to main and wipes history of repo | Project | Unlikely | Catastrophic | Instil clear access rights for team members, and distinguish from team leader, who will approve and deny pull requests | No | | N/A for now |
 | Team member takes idea\asset without citing source | Project, people | Likely | Serious | Cite URLs or include a written explanation in all code and documentation stating where the idea or asset was taken from | No | | N/A for now |
+| Sprint takes longer than planned | Project | Likely | Serious | Ensure, by all means necessary, that the current sprint is finished by the next meeting. Additionally, arrange more meetings than usual for tighter collaboration | Yes | | 2024-03-07: Sprint 1 took a week longer than planned since the frontend and backend had not yet been connected and we consequently didn't have a working prototype just yet |
+| **Two sprints in a row** take longer than planned | Project | Possible | Catastrophic | Seriously re-evaluate distribution of workload in order to find reason for such a sustained delay | No | Re-evaluate distribution of workload for all members of team | N/A for now |
 
 ##### Alternative Risk Matrix:
 https://excalidraw.com/#room=1851bcfc9176792aff9a,kMrRJ1w7mM6gC4j7od8n8w
