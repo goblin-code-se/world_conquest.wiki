@@ -2,6 +2,17 @@
 | --- | --- | --- | --- | --- |
 | 6 | 5 | Face-to-face | 2024/02/21, 15:00 - 17:00 | Jo Burnett |
 
+### Matters from last meeting
+
+- ~~GDScript versus C#~~
+- ~~Delegations of tasks for first sprint~~
+- ~~How to create 2D sprites to represent factions~~
+- ~~Dice combat comparison~~
+- ~~Procedurally generated board with clusters, from noise~~
+- ~~Combat log~~
+- ~~Theatre role selection~~
+- ~~Feature development~~
+
 ### Issues discussed this meeting
 
 - Implementation of dice rolls
