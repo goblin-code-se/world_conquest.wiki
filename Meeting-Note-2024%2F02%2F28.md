@@ -2,6 +2,15 @@
 | --- | --- | --- | --- | --- |
 | 6 | 4 | Face-to-face | 2024/02/28, 13:00 - 15:00 | Jo Burnett |
 
+### Matters from last meeting
+
+- Implementation of dice rolls
+- ~~Implementation of map~~
+- Work on dice roll scene
+- Dice combat comparison
+- ~~Ask Mr Raffles about creative liberties with board tomorrow~~
+- Different types of dice for attackers/defenders
+
 ### Issues discussed this meeting
 
 - Implementation of UI
@@ -68,5 +77,3 @@
 ### Date of next meeting
 
 #### 2024/03/06
-
-# END
