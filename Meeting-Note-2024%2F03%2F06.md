@@ -1,6 +1,6 @@
 | Team Number | Names of members present | Meeting format | Date and time | Meeting co-ordinator |
 | --- | --- | --- | --- | --- |
-| 6 | 6 | Hybrid | 2024/02/28, 13:00 - 14:00 | Jo Burnett |
+| 6 | 6 | Hybrid | 2024/03/06, 13:00 - 14:00 | Jo Burnett |
 
 ### Issues discussed this meeting
 
