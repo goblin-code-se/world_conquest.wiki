@@ -34,6 +34,7 @@
 ###### Jo
 - Continue to merge pull requests
 - Continue to delegate tasks
+- Produce ER diagram in Mei's place
 
 ###### John and Ricardo
 - Continue work on game logic
