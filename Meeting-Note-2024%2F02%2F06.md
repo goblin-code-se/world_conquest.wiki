@@ -18,10 +18,8 @@
 
 - Format of risk analysis documentation
 - Git practices
-- Japanese date formatting
+- ISO 8601 date formatting
 
 ### Date of next meeting
 
 #### 2024/02/08
-
-# END
