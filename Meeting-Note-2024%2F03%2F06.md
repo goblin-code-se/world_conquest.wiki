@@ -2,6 +2,16 @@
 | --- | --- | --- | --- | --- |
 | 6 | 6 | Hybrid | 2024/03/06, 13:00 - 14:00 | Jo Burnett |
 
+### Matters from last meeting
+
+- ~~Implementation of UI~~
+- ~~Data structure involved in breadth-first search~~
+- ~~Graph data structure needs reworking~~
+  - ~~Needs better type hinting~~
+  - ~~Clarification is needed on what `vertices` variable exactly means~~
+    - ~~If this means "nodes", rename as such to `nodes`~~
+- ~~UI must be merged ASAP~~
+
 ### Issues discussed this meeting
 
 - All hands on deck for first prototype
