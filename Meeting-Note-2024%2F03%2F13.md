@@ -14,13 +14,29 @@
 ### Issues discussed this meeting
 
 - More work on game logic
+- Entity-relationship diagram needed for project
 
 ### Decisions agreed this meeting
 
 - More work on game logic
   - John needs backup for development/implementation of game logic
     - Likely to be Ricardo
-- `ui_fix_real` and `map_data` branches to be merged
+- `ui_fix_real` and `map_data` branches need to be merged
+- Entity-relationship diagram needed for project
+
+##### Tasks for second sprint (first week):
+
+###### Mei
+- If recovered from illness:
+  - Produce an ER diagram
+  - Continue to approve pull requests
+
+###### Jo
+- Continue to merge pull requests
+- Continue to delegate tasks
+
+###### John and Ricardo
+- Continue work on game logic
 
 ### Date of next meeting
 
