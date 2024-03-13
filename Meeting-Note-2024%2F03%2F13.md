@@ -21,3 +21,7 @@
   - John needs backup for development/implementation of game logic
     - Likely to be Ricardo
 - `ui_fix_real` and `map_data` branches to be merged
+
+### Date of next meeting
+
+#### 2024/03/20
