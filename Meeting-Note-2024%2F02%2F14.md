@@ -4,7 +4,9 @@
 
 ### Matters from last meeting
 
-#### N/A
+- ~~Game rules~~
+- ~~Game mechanics~~
+- ~~Length of turns~~
 
 ### Issues discussed this meeting
 
