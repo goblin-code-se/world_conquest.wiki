@@ -4,13 +4,19 @@
 
 ### Matters from last meeting
 
-#### N/A
+- ~~PERT chart~~
+- ~~Risk analysis~~
+- ~~Implementation data structure for board game~~
+- ~~Git basics~~
+- ~~Establishment of deadlines~~
+- ~~Format of risk analysis documentation~~
+- ~~Git practices~~
+- ~~ISO 8601 date formatting~~
 
 ### Issues discussed this meeting
 
 - Game rules
 - Game mechanics
-
 
 ### Decisions agreed this meeting
 
@@ -18,6 +24,4 @@
 
 ### Date of next meeting
 
-#### TBC
-
-# END
+#### 2024/02/14
