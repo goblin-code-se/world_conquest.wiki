@@ -12,3 +12,8 @@
 
 **Risk Analysis**
 - [Risk Matrix and Chart](Risk%20Analysis)
+
+***TODO***
+- Requirements 
+- Entity relationship diagram
+- Sequence diagram
