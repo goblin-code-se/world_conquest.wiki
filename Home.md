@@ -16,4 +16,4 @@
 ***TODO***
 - [Requirements](Requirements)
 - Entity relationship diagram
-- Sequence diagram
+- [Sequence diagram](Sequence%20Diagram)
