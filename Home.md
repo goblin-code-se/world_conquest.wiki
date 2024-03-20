@@ -2,8 +2,10 @@
 
 **Programming**
 - [Style Guide](Style-Guide)
+- [Sequence diagram](Sequence%20Diagram)
 
 **Admin**
+- [Requirements](Requirements)
 - [Deadlines](Deadlines)
 - [PERT](PERT)
 - [Meeting notes](Meeting-notes)
@@ -14,6 +16,4 @@
 - [Risk Matrix and Chart](Risk%20Analysis)
 
 ***TODO***
-- [Requirements](Requirements)
 - Entity relationship diagram
-- [Sequence diagram](Sequence%20Diagram)
