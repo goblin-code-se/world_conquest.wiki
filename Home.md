@@ -9,9 +9,7 @@
 - [Requirements](Requirements)
 - [Deadlines](Deadlines)
 - [PERT](PERT)
+- [Risk Matrix and Chart](Risk%20Analysis)
 - [Meeting notes](Meeting-notes)
 - [Choice of Programming Language](Choice%20of%20Programming%20Language.md)
 - [Sprint documentation](Sprint%20Documentation)
-
-**Risk Analysis**
-- [Risk Matrix and Chart](Risk%20Analysis)
