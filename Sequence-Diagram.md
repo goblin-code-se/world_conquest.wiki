@@ -1,8 +1,8 @@
 ```mermaid
 sequenceDiagram
     actor User
+    GUI ->> User: Indicate placement phase
     loop Placing troops
-        GUI ->> User: Indicate troop placement
         User ->> GUI: select territory
         GUI ->> User: ask how many troops
         User ->> GUI: give amount of troops
