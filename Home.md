@@ -3,6 +3,7 @@
 **Programming**
 - [Style Guide](Style-Guide)
 - [Sequence diagram](Sequence%20Diagram)
+- [Entity relationship diagram](Entity%20Relationship%20Diagram)
 
 **Admin**
 - [Requirements](Requirements)
@@ -14,6 +15,3 @@
 
 **Risk Analysis**
 - [Risk Matrix and Chart](Risk%20Analysis)
-
-***TODO***
-- Entity relationship diagram
