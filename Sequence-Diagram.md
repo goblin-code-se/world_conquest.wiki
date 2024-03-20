@@ -11,6 +11,7 @@ sequenceDiagram
         end
     loop Attacking
         alt select a territory
+            GUI ->> User: indicate attack phase
             User ->> GUI: select territories
             GUI ->> Territory: .attack(territory1, territory2, units) 
             Territory ->> Territory: .attack(territory, units)
@@ -22,6 +23,7 @@ sequenceDiagram
         end
     end
     alt move units
+        GUI ->> User: indicate movement phase
         User ->> GUI: select territories
         GUI ->> Territory: .move(territory1, territory2, units)
         Territory ->> Territory: .move(territory, units)
