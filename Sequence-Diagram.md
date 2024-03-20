@@ -1,6 +1,14 @@
 ```mermaid
 sequenceDiagram
     actor User
+    loop Placing troops
+        GUI ->> User: Indicate troop placement
+        User ->> GUI: select territory
+        GUI ->> User: ask how many troops
+        User ->> GUI: give amount of troops
+        GUI ->> Territory: .add_troops(number of troops)
+        GUI ->> User: reflect change
+        end
     loop Attacking
         alt select a territory
             User ->> GUI: select territories
