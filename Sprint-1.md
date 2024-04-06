@@ -20,7 +20,7 @@
 
 ## [Requirements analysis](Requirements)
 
-## TODO: Design
+## [Design](Entity%20Relationship%20Diagram)
 
 ## TODO: Testing
 
