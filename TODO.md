@@ -28,18 +28,15 @@
 ### Standard game functionality
 - [ ] Game-play
 	- [ ] Reinforcements to the troops of each player based on number of territories control, continents controlled, and sets of cards they trade in.
-	- [ ] Dynamics of attack
 	- [ ] Fortification at the end of turn
 - [ ] Dice-rolling mechanics
 	- [ ] Full mechanics of the 3D rolling dice (ugh)
-	- [ ] Both the attacker and defender roll dices.
-	- [ ] Armies removed based on results
+	- [ ] Both the attacker and defender roll dices (3d integration for it)
 	- [ ] Rules for maximum number of dices that can be rolled by each at that point.
 - [ ] Cards system
 	- [ ] Deck of territory cards to be drawn at the end of each turn (if player conquered at least one territory.)
 	- [ ] functionality for players to turn in sets of cards for additional troops.
 - [ ] Player actions
-	- [ ] Player should be able to choose a certain number of troops from one territory to another (fortification)
 	- [ ] Player should be able to choose with how many troops to attack from one territory to another
 - [ ] UI
 	- [ ] Game initialization (divided for each player.)
@@ -49,18 +46,14 @@
 			- [ ] Add new player button (save the name, assign a number according to whether it was the first to be added)
 			- [ ] Each player rolls a dice. Save value for deciding the order where territories will be chosen.
 			- [ ] ! Could include the functionality of adding graphics here (though less important), where each player can upload a photo of them that will be shown as their pfp
-	- [ ] End turn button
-		- [ ] Validate that all necessary actions (fortification, card drawing, etc. have been completed before ending the turn)
-	- [ ] Exit buttton
-	- [ ] Go to next phase of turn button
-	- [ ] Display current troop numbers on each territory
-	- [ ] Indicate the current player and their available actions (# of attacks left (in that same attack), troops to deploy)       
+	- [ ] End turn button -> Validate that all necessary actions (fortification, card drawing, etc. have been completed before ending the turn)
+	- [ ] Exit buttton (exit the whole game I mean) (saving the current game would be cool lol)
+	- [ ] Display current troop numbers on each territory       
     - [ ] Ability to change the name of the country.
 		- [ ] Make sure the name is unique across the board.
 	- [ ] Ability to edit the paths between countries (I suppose, before the start of the game)
 		- [ ] Mainly adding new paths
 		- [ ] Could delete paths if it is linked to somewhere else already somehow.
-- [ ] Victory conditions/checking
 - [ ] AI player
 - [ ] "Uploading graphics assets" "Graphics uploaded to the game instead of everything being hardcoded"????? (quentin raffles requirement) (mainly for cards appearance)
 - [ ] Testing
