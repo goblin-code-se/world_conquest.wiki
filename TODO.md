@@ -29,6 +29,7 @@
 - [ ] Game-play
 	- [ ] Reinforcements to the troops of each player based on number of territories control, continents controlled, and sets of cards they trade in.
 	- [ ] Fortification at the end of turn
+	- [ ] Player should be able to choose with how many troops to attack from one territory to another
 - [ ] Dice-rolling mechanics
 	- [ ] Full mechanics of the 3D rolling dice (ugh)
 	- [ ] Both the attacker and defender roll dices (3d integration for it)
@@ -36,8 +37,6 @@
 - [ ] Cards system
 	- [ ] Deck of territory cards to be drawn at the end of each turn (if player conquered at least one territory.)
 	- [ ] functionality for players to turn in sets of cards for additional troops.
-- [ ] Player actions
-	- [ ] Player should be able to choose with how many troops to attack from one territory to another
 - [ ] UI
 	- [ ] Game initialization (divided for each player.)
 		- [ ] Predefined number of troops for each player to place at the beginning
@@ -46,17 +45,17 @@
 			- [ ] Add new player button (save the name, assign a number according to whether it was the first to be added)
 			- [ ] Each player rolls a dice. Save value for deciding the order where territories will be chosen.
 			- [ ] ! Could include the functionality of adding graphics here (though less important), where each player can upload a photo of them that will be shown as their pfp
+
 	- [ ] End turn button -> Validate that all necessary actions (fortification, card drawing, etc. have been completed before ending the turn)
-	- [ ] Exit buttton (exit the whole game I mean) (saving the current game would be cool lol)
-	- [ ] Display current troop numbers on each territory       
+	- [ ] Exit button (exit the whole game I mean) (saving the current game would be cool lol) 
     - [ ] Ability to change the name of the country.
 		- [ ] Make sure the name is unique across the board.
 	- [ ] Ability to edit the paths between countries (I suppose, before the start of the game)
 		- [ ] Mainly adding new paths
 		- [ ] Could delete paths if it is linked to somewhere else already somehow.
-   - [ ] Implement some audio in the background if possible (and if easy)
+	- [ ] Implement some audio in the background (if fast to implement)
+	- [ ] "Uploading graphics assets" "Graphics uploaded to the game instead of everything being hardcoded"????? (quentin raffles requirement) (mainly for cards appearance)
 - [ ] AI player
-- [ ] "Uploading graphics assets" "Graphics uploaded to the game instead of everything being hardcoded"????? (quentin raffles requirement) (mainly for cards appearance)
 - [ ] Testing
 
 ### Extra game functionality
