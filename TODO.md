@@ -26,12 +26,6 @@
 
 ## Game functionality temporary to-do list (by Ricardo)
 ### Standard game functionality
-- [ ] Game initialization (divided for each player.)
-	- [ ] Each player starts rolling a dice and that decides the order in which they will choose a territory.
-	- [ ] Ownership divided between all the players
-	- [ ] Each player choosing or being assigned a territory
-	- [ ] Predefined number of troops for each player to place at the beginning
-		- [ ] Dependant on number of players
 - [ ] Game-play
 	- [ ] Reinforcements to the troops of each player based on number of territories control, continents controlled, and sets of cards they trade in.
 	- [ ] Dynamics of attack
