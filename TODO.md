@@ -62,6 +62,7 @@
 - [ ] Victory conditions/checking
 - [ ] AI player
 - [ ] "Uploading graphics assets" "Graphics uploaded to the game instead of everything being hardcoded"????? (quentin raffles requirement) (mainly for cards appearance)
+- [ ] Testing
 
 ### Extra game functionality
 
