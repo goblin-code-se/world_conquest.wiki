@@ -18,3 +18,39 @@
 | **Testing docs (Mei still needs to do)** | 0/10 |
 | Code | 20/50 |
 | **Group report (Finn still needs to do)** | 0/5 |
+
+
+
+
+
+
+## Standard game functionality temporary to-do list
+- [ ] Game initialization (divided for each player.)
+	- [ ] Each player starts rolling a dice and that decides the order in which they will choose a territory.
+	- [ ] Ownership divided between all the players
+	- [ ] Each player choosing or being assigned a territory
+	- [ ] Predefined number of troops for each player to place at the beginning
+		- [ ] Dependant on number of players
+- [ ] Game-play
+	- [ ] Reinforcements to the troops of each player based on number of territories control, continents controlled, and sets of cards they trade in.
+	- [ ] Dynamics of attack
+	- [ ] Fortification at the end of turn
+- [ ] Dice-rolling mechanics
+	- [ ] Full mechanics of the 3D rolling dice (ugh)
+	- [ ] Both the attacker and defender roll dices.
+	- [ ] Armies removed based on results
+	- [ ] Rules for maximum number of dices that can be rolled by each at that point.
+- [ ] Cards system
+	- [ ] Deck of territory cards to be drawn at the end of each turn (if player conquered at least one territory.)
+	- [ ] functionality for players to turn in sets of cards for additional troops.
+- [ ] Player actions
+	- [ ] Player should be able to choose a certain number of troops from one territory to another (fortification)
+	- [ ] Player should be able to choose with how many troops to attack from one territory to another
+- [ ] UI
+	- [ ] End turn button
+		- [ ] Validate that all necessary actions (fortification, card drawing, etc. have been completed before ending the turn)
+	- [ ] Exit buttton
+	- [ ] Go to next phase of turn button
+	- [ ] Display current troop numbers on each territory
+	- [ ] Indicate the current player and their available actions (# of attacks left (in that same attack), troops to deploy)
+- [ ] Victory conditions/checking
