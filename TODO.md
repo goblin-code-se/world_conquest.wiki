@@ -24,7 +24,7 @@
 
 
 
-## Standard game functionality temporary to-do list
+## Standard game functionality temporary to-do list (by Ricardo)
 - [ ] Game initialization (divided for each player.)
 	- [ ] Each player starts rolling a dice and that decides the order in which they will choose a territory.
 	- [ ] Ownership divided between all the players
