@@ -54,6 +54,7 @@
 	- [ ] Ability to edit the paths between countries (I suppose, before the start of the game)
 		- [ ] Mainly adding new paths
 		- [ ] Could delete paths if it is linked to somewhere else already somehow.
+   - [ ] Implement some audio in the background if possible (and if easy)
 - [ ] AI player
 - [ ] "Uploading graphics assets" "Graphics uploaded to the game instead of everything being hardcoded"????? (quentin raffles requirement) (mainly for cards appearance)
 - [ ] Testing
