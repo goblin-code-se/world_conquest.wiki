@@ -48,6 +48,10 @@
 	- [ ] Player should be able to choose a certain number of troops from one territory to another (fortification)
 	- [ ] Player should be able to choose with how many troops to attack from one territory to another
 - [ ] UI
+	- [ ] Game start screen
+		- [ ] Add new player button (save the name, assign a number according to whether it was the first to be added)
+		- [ ] Each player rolls a dice. Save value for deciding the order where territories will be chosen.
+		- [ ] ! Could include the functionality of adding graphics here (though less important), where each player can upload a photo of them that will be shown as their pfp
 	- [ ] End turn button
 		- [ ] Validate that all necessary actions (fortification, card drawing, etc. have been completed before ending the turn)
 	- [ ] Exit buttton
