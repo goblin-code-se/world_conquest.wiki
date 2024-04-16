@@ -24,7 +24,8 @@
 
 
 
-## Standard game functionality temporary to-do list (by Ricardo)
+## Game functionality temporary to-do list (by Ricardo)
+### Standard game functionality
 - [ ] Game initialization (divided for each player.)
 	- [ ] Each player starts rolling a dice and that decides the order in which they will choose a territory.
 	- [ ] Ownership divided between all the players
@@ -52,5 +53,24 @@
 	- [ ] Exit buttton
 	- [ ] Go to next phase of turn button
 	- [ ] Display current troop numbers on each territory
-	- [ ] Indicate the current player and their available actions (# of attacks left (in that same attack), troops to deploy)
+	- [ ] Indicate the current player and their available actions (# of attacks left (in that same attack), troops to deploy)       
+    - [ ] Ability to change the name of the country.
+		- [ ] Make sure the name is unique across the board.
+	- [ ] Ability to edit the paths between countries (I suppose, before the start of the game)
+		- [ ] Mainly adding new paths
+		- [ ] Could delete paths if it is linked to somewhere else already somehow.
 - [ ] Victory conditions/checking
+- [ ] AI player
+- [ ] "Uploading graphics assets" "Graphics uploaded to the game instead of everything being hardcoded"????? (quentin raffles requirement) (mainly for cards appearance)
+
+### Extra game functionality
+
+- [ ] Mission cards (win immediately if conditions satisfied) (all of this require specific checking, both of conditions satisfied and whether the user received X card)
+	- [ ] Capture Europe, Australia and one other continent
+	- [ ] capture Europe, South America and one other continent
+	- [ ] capture North America and Africa
+	- [ ] capture Asia and South America
+	- [ ] capture North America and Australia
+	- [ ] capture 24 territories
+	- [ ] destroy all armies of a named opponent (define by number of player, but output by corresponding name of the player) or, in the case of being the named player oneself (checking), to capture 24 territories
+	- [ ] capture 18 territories and occupy each with two troops
