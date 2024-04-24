@@ -17,7 +17,12 @@
 
 - Charlie's continued absence during critical part of development
 - Peer review incoming
-
+- Extra requirements:
+  - Edit paths between countries
+  - Upload graphic assets
+  - Rename countries
+  - Players must input names (and possible profile pictures)
+ 
 ### Decisions agreed this meeting
 
 - **Charlie no longer on team** 
@@ -27,6 +32,7 @@
 - Unit testing needs completion
 - Final sprint document needs pre-emptive completion
 - AI going to be aggressive in behaviour
+- Board editor needed to satisfy extra requirements
 
 ##### Tasks for third sprint (second week):
 
