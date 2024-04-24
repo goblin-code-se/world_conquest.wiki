@@ -69,5 +69,3 @@
 ### Date of next meeting
 
 #### 2024/02/28
-
-# END
