@@ -20,7 +20,9 @@
 
 ### Decisions agreed this meeting
 
-- **Charlie no longer on team - minimal peer review marks to be awarded**
+- **Charlie no longer on team** 
+  - Minimal peer review marks to be awarded
+  - No commits to any part of repo
 - Everyone else on team to be awarded 20/20 each
 - Unit testing needs completion
 - Final sprint document needs pre-emptive completion
