@@ -1,3 +1,7 @@
+# Requirements
+
+Listed below is a compiled set of requirements for the project. Each entry into this table contains a label for the type of requirement (functional or non-functional), the level of importance to the client (desirable or mandatory) and a brief description of the requirement.
+
 | Requirement Type | Importance | Requirement |
 | --- | --- | --- |
 | Non-functional | Desirable | Simultaneous Windows and macOS support |
