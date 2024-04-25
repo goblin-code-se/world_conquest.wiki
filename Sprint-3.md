@@ -11,7 +11,7 @@
 ## Individual key contributions
 | | |
 | --- | --- |
-| Jo | Managing `main` in repo <br/> Accepting and merging pull requests made by team members <br/> Stepping in to finish Charlie's work - implementation of dice roll  |
+| Jo | Managing `main` in repo <br/> Accepting and merging pull requests made by team members <br/> Stepping in to finish Charlie's work - implementation of dice roll <br/> Completely rewriting most of the codebase for the sake of clarity, optimisation and last-minute bug fixing |
 | Mei | Completing unit testing for the codebase <br/>  |
 | Finn | Managing the repo wiki where all project documentation is stored <br/> Keeping minutes of all sprint meetings |
 | John | Implementing computer-controlled player functionality |  
