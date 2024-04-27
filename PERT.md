@@ -2,9 +2,9 @@
 
 flowchart LR
 
-MVP("`**Minimum Viable Product**`")
-S2("`**Product Stage 2**`")
-Z("`**Final project delivery**`")
+MVP("`**Minimum Viable Product**`"):::critical
+S2("`**Product Stage 2**`"):::critical
+Z("`**Final project delivery**`"):::critical
 S2 --> Z
 
 classDef critical stroke:#f00
@@ -22,7 +22,7 @@ start --> doc --> pert & risk & sprint & meet --> MVP
 
 subgraph Early Development
 earlyA(Board structure)
-earlyB(Game Logic)
+earlyB(Game Logic):::critical
 earlyD(Mockup Art)
 earlyF(Programmer Art UI)
 earlyG(Simulated dice rolling)
@@ -34,8 +34,8 @@ earlyA --> earlyH
 %% Player interaction
 subgraph Player Interaction
 H(Timer)
-F(Basic AI)
-L(Advanced AI)
+F(Basic AI):::critical
+L(Advanced AI):::critical
 end
 earlyB & earlyG --> F --> MVP --> L --> S2
 H --> MVP 
