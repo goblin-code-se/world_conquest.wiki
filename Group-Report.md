@@ -62,9 +62,9 @@ All present and attending on the team are in unanimous agreement that the member
 
 ### **Final marks**:
 
-- Jo: 20/20
-- Mei: 20/20
-- Finn: 20/20
-- John: 20/20
-- Ricardo: 20/20
-- Charlie: 3/20
+- Jo: 23
+- Mei: 23
+- Finn: 23
+- John: 23
+- Ricardo: 23
+- Charlie: 2
