@@ -10,14 +10,14 @@
 | | |
 | -- | -- |
 | Planning docs | 3/5 |
-| Meeting notes | 3/5 |
+| Meeting notes | 4/5 |
 | Sprint docs | 4/10 |
-| Design docs (high level) | 2/5 |
-| Design docs (low level) | 3/5 |
+| Design docs (high level) | 4/5 |
+| Design docs (low level) | 5/5 |
 | Software docs | 4/5 |
 | **Testing docs (Mei still needs to do)** | 0/10 |
-| Code | 20/50 |
-| **Group report (Finn still needs to do)** | 0/5 |
+| Code | 43/50 |
+| Group report | 5/5 |
 
 
 
