@@ -9,14 +9,35 @@
 | Sprint end date | 2024/05/03 |
 
 ## Individual key contributions
-| | |
-| --- | --- |
-| Jo | Managing `main` in repo <br/> Accepting and merging pull requests made by team members <br/> Stepping in to finish Charlie's work - implementation of dice roll <br/> Completely rewriting most of the codebase for the sake of clarity, optimisation and last-minute bug fixing |
-| Mei | Completing unit testing for the codebase <br/>  |
-| Finn | Managing the repo wiki where all project documentation is stored <br/> Keeping minutes of all sprint meetings |
-| John | Implementing computer-controlled player functionality |  
-Ricardo | Implementing mission cards |
-| Charlie | N/A (Hiatus) |
+
+
+Jo: 
+- [x] Managing `main` in repo 
+- [x] Accepting and merging pull requests made by team members 
+- [x] Stepping in to finish Charlie's work - implementation of dice roll 
+- [x] Completely rewriting most of the codebase for the sake of clarity, optimisation and last-minute bug fixing
+
+Mei: 
+- [x] Completing unit testing for the codebase
+
+Finn:
+- [x] Managing the repo wiki where all project documentation is stored 
+- [x] Keeping minutes of all sprint meetings
+- [x] Finalising documentation for:
+  - [x] Sprint meeting minutes
+  - [x] End-of-sprint summary documents
+  - [x] Group report
+  - [x] Peer review
+  - [x] PERT chart
+
+John:
+- [x] Implementing computer-controlled player functionality
+  
+Ricardo
+- [x] Implementing mission cards
+
+Charlie
+- N/A (Hiatus)
 
 ## [Requirements analysis](Requirements)
 
