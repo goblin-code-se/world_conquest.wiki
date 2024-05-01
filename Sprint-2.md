@@ -36,7 +36,7 @@ John & Ricardo:
 - [x] Game over state <br/>
 
 Charlie: 
-- [x] N/A (Hiatus)
+- N/A (Hiatus)
 
 ## [Requirements analysis](Requirements)
 
