@@ -9,13 +9,34 @@
 | Sprint end date | 2024/03/20 |
 
 ## Individual key contributions
-| | |
-| --- | --- |
-| Jo | Managing `main` in repo <br/> Accepting and merging pull requests made by team members <br/> Proposing, and helping to implement, major redesign of frontend |
-| Mei | Producing an entity-relationship diagram for the project denoting how each object in the code interacts with each other <br/> Producing a sequence diagram stipulating the working loops of each of the project's processes <br/> Approving pull requests for Jo to merge into `main` |
-| Finn | Managing the repo wiki where all project documentation is stored <br/> Keeping minutes of all sprint meetings <br/> Redesigning game board for project <br/> Optimising/debugging scripts for: <br/> - UI/frontend <br/> - Player class <br/> - Player queue class |
-| John & Ricardo | Continuing development on project backend: <br/> - Ownership system for territories on board <br/> - Territory class for logic regarding territories on board <br/> - Game over state |
-| Charlie | N/A (Hiatus) |
+
+Jo:
+- [x] Managing `main` in repo
+- [x] Accepting and merging pull requests made by team members 
+- [x] Proposing, and helping to implement, major redesign of frontend <br/>
+
+Mei: 
+- [x] Producing an entity-relationship diagram for the project denoting how each object in the code interacts with each other 
+- [x] Producing a sequence diagram stipulating the working loops of each of the project's processes 
+- [x] Approving pull requests for Jo to merge into `main` <br/>
+
+Finn: 
+- [x] Managing the repo wiki where all project documentation is stored 
+- [x] Keeping minutes of all sprint meetings 
+- [x] Redesigning game board for project 
+- [x] Optimising/debugging scripts for: 
+  - [x] UI/frontend 
+  - [x] Player class
+  - [x] Player queue class <br/>
+
+John & Ricardo:
+- [x] Continuing development on project backend: 
+- [x] Ownership system for territories on board 
+- [x] Territory class for logic regarding territories on board 
+- [x] Game over state <br/>
+
+Charlie: 
+- [x] N/A (Hiatus)
 
 ## [Requirements analysis](Requirements)
 
