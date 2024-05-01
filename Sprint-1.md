@@ -9,14 +9,36 @@
 | Sprint end date | 2024/03/06 |
 
 ## Individual key contributions
-| | |
-| --- | --- |
-| Jo | Managing `main` in repo <br/> Accepting and merging pull requests made by team members <br/> |
-| Mei | Producing a style guide for every script in the project, explaining required documentation and naming convention practices <br/> Approving pull requests for Jo to merge into `main` |
-| Finn | Managing the repo wiki where all project documentation is stored <br/> Producing all art assets for the project <br/> Developing scripts for: <br/> - UI/frontend <br/> - Player class <br/> - Queue class to allow players to take turns |
-| John | Producing scripts for various backend systems in project, including: <br/> - Backend graph structure for board <br/> - Territory class for logic regarding territories on board  |
-| Ricardo | Producing initial build of dice roll animation <br/> Producing script for dice roll logic <br/> Aiding John with backend development |
-| Charlie | Further developing dice roll animation <br/> |
+
+
+Jo: 
+- [x] Managing `main` in repo 
+- [x] Accepting and merging pull requests made by team members
+
+Mei:
+- [x] Producing a style guide for every script in the project, explaining required documentation and naming convention practices
+- [x] Approving pull requests for Jo to merge into `main`
+
+Finn:
+- [x] Managing the repo wiki where all project documentation is stored 
+- [x] Producing all art assets for the project 
+- [x] Developing scripts for: 
+  - [x] UI/frontend 
+  - [x] Player class 
+  - [x] Queue class to allow players to take turns
+
+John: 
+- [x] Producing scripts for various backend systems in project, including:
+  - [x] Backend graph structure for board 
+  - [x] Territory class for logic regarding territories on board
+
+Ricardo: 
+- [x] Producing initial build of dice roll animation 
+- [x] Producing script for dice roll logic 
+- [x] Aiding John with backend development
+
+Charlie: 
+- [x] Further developing dice roll animation
 
 ## [Requirements analysis](Requirements)
 
