@@ -44,7 +44,7 @@ Charlie:
 
 ## [Design](Entity%20Relationship%20Diagram)
 
-## TODO: Testing
+## [Testing](Testing)
 
 ## Summary of sprint
 This sprint ended up taking longer than we anticipated. Development of the backend for the project, as well as linking the frontend to the backend, proved to be (and is still proving to be, at the time of writing) quite a challenge. We sadly did not have a fully working prototype by the end of this sprint, although what we have is definitely presentable and we have received positive feedback from the client thus far every time we have presented our work. There is considerable room for improvement in several areas of our development processes.
