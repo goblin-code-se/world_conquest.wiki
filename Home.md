@@ -4,6 +4,7 @@
 - [Style Guide](Style-Guide)
 - [Sequence diagram](Sequence%20Diagram)
 - [Entity relationship diagram](Entity%20Relationship%20Diagram)
+- [Testing documentation](Testing)
 
 **Admin**
 - [Requirements](Requirements)
