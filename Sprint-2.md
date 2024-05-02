@@ -42,7 +42,7 @@ Charlie:
 
 ## [Design](Entity%20Relationship%20Diagram)
 
-## TODO: Testing
+## [Testing](Testing)
 
 ## Summary of sprint
 During this sprint, we were thankfully able to be more punctual and stick to a pattern of two-week-long sprints. However, unfortunately, the same issues relating to external obligations and responsibilities, both occupational and academic, continued into this sprint. This was compounded by the sudden disappearance of a team member, who later explained that she had experienced a sudden bereavement and was unable to work as usual. Nevertheless, some good progress was made in this sprint, with our presentations to the client continually met with positive responses.
