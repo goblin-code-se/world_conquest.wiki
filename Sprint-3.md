@@ -43,7 +43,7 @@ Charlie
 
 ## [Design](Entity%20Relationship%20Diagram)
 
-## TODO: Testing
+## [Testing](Testing)
 
 ## Summary of sprint
 As the final sprint before submission, this particular sprint was inevitably going to be absolutely critical to the success of the project. Thankfully, after continuing to grapple with a multitude of continuing issues relating to external academic and occupational responsibilities, which became worse than ever during this final sprint, and came alongside new setbacks involving a continually absent teammate and a hospitalisation, we were quickly able to pick up momentum once again.
