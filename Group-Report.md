@@ -1,6 +1,6 @@
 # Software Engineering Group Report - Team 2 a.k.a. Goblin Code
 
-This end-of-project report aims to summarise Goblin Code's collective accomplishments while developing World Conquest for Watson Games, as well as offering reflection on the pitfalls and obstacles we faced, and how we might act differently to prevent, or better handle, those obstacles were we to do this project again.
+This end-of-project report aims to summarise Goblin Code's collective accomplishments while developing World Conquest for Watson Games, as well as offering reflection on the pitfalls and obstacles we faced, and how we might act differently to prevent, or better handle, those obstacles were we to do this project again. **Included at the bottom of this report is the final peer review for the team, after a considerable amount of deliberation among all members.**
 
 ## Major achievements and new skills
 
