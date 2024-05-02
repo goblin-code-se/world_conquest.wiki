@@ -90,6 +90,24 @@ Will need further investigation, however when testing the AIs at varying difficu
 
 ## Inputs
 
+Retested the last test WITH the occasional awarded troops to territories from cards turned off to see if it's just that
+
+## Expected outputs
+
+The placement of troops should be improved
+
+## Actual outputs
+
+Placement of troops was improved immediately
+
+## Pass/Fail
+
+Pass
+
+---
+
+## Inputs
+
 Selecting territories
 
 ## Expected outputs
